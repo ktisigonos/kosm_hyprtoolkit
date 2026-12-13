@@ -24,3 +24,27 @@ accent. Sizes, roundings, the icon theme and fonts are left alone.
 | `h1_size`, `h2_size`, `h3_size`, `font_size`, `small_font_size` | null; points |
 | `icon_theme`, `font_family`, `font_family_monospace` | null |
 | `extra` | none; other options by name |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
